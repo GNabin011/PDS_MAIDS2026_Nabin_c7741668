@@ -155,13 +155,13 @@ Make sure Python 3 is installed on your computer.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/bibekpandey3334/PDS_MAIDS2026_Bibek_c7719064.git
+git clone https://github.com/GNabin011/PDS_MAIDS2026_Nabin_c7741668
 ```
 
 ### Step 2: Navigate to the Project Folder
 
 ```bash
-cd PDS_MAIDS2026_Bibek_c7719064
+cd PDS_MAIDS2026_Nabin_c7741668
 ```
 
 ### Step 3: Install Required Libraries
